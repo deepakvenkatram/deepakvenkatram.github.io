@@ -1,12 +1,41 @@
+/* --- Preloader --- */
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--primary-bg);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease;
+}
+
+.loader {
+    border: 8px solid var(--secondary-bg);
+    border-top: 8px solid var(--accent-color);
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
 /* --- New Color Variables & Typography --- */
 :root {
-    --primary-bg: #111; /* Darker, sleek background */
-    --secondary-bg: #1B1B1D; /* Used for sections to create subtle contrast */
-    --accent-color: #FF9500;
-    --text-color: #F5F5F7;
-    --secondary-text-color: #A0A0A0; /* Lighter secondary text */
-    --card-bg: #222;
-    --shadow-dark: rgba(0, 0, 0, 0.6);
+    --primary-bg: #FFFFFF; /* White background */
+    --secondary-bg: #F5F5F7; /* Light gray for sections */
+    --accent-color: #1a73e8; /* A vibrant blue for accents */
+    --text-color: #202124; /* Dark gray for text */
+    --secondary-text-color: #5f6368; /* Lighter gray for secondary text */
+    --card-bg: #FFFFFF; /* White cards with shadows */
+    --shadow-dark: rgba(0, 0, 0, 0.1); /* Softer shadow */
 }
 
 * {
@@ -148,7 +177,7 @@ nav {
 
 .cta-button {
     background-color: var(--accent-color);
-    color: var(--primary-bg);
+    color: #FFFFFF; /* White text on the button */
     padding: 16px 32px;
     border-radius: 50px;
     font-weight: 600;
@@ -159,43 +188,41 @@ nav {
 
 .cta-button:hover {
     transform: translateY(-8px);
-    background-color: #FFB347;
-    box-shadow: 0 15px 30px rgba(255, 149, 0, 0.5);
+    background-color: #1a73e8; /* Keep the accent color on hover */
+    box-shadow: 0 15px 30px rgba(26, 115, 232, 0.3); /* Softer shadow */
 }
 
-/* Hexagon Image Styling */
-.hero-image-hexagon-container {
+/* Circle Image Styling */
+.hero-image-circle-container {
     flex: 1;
     display: flex;
     justify-content: center;
     align-items: center;
     z-index: 1;
-    max-width: 450px;
+    max-width: 400px; /* Adjusted for a circle */
     min-width: 300px;
     animation: fadeInScale 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
-.hero-image-hexagon {
+.hero-image-circle {
     width: 100%;
-    height: auto;
-    aspect-ratio: 1 / 1.15;
+    aspect-ratio: 1 / 1;
     background-color: var(--accent-color);
-    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
     position: relative;
     overflow: hidden;
-    transform: rotate(30deg);
-    box-shadow: 0 0 0 8px var(--accent-color), 0 10px 40px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 0 8px var(--accent-color), 0 10px 40px var(--shadow-dark);
 }
 
-.hero-image-hexagon img {
+.hero-image-circle img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
-    transform: rotate(-30deg) scale(1.1);
+    transform: scale(1.1);
     transition: transform 0.5s ease;
 }
 
@@ -282,8 +309,8 @@ nav {
 .skills-list li:hover {
     transform: translateY(-5px);
     background-color: var(--accent-color);
-    color: var(--primary-bg);
-    box-shadow: 0 5px 20px rgba(255, 149, 0, 0.4);
+    color: #FFFFFF; /* White text on hover */
+    box-shadow: 0 5px 20px rgba(26, 115, 232, 0.3); /* Softer shadow */
 }
 
 .skills-list li i {
@@ -294,7 +321,7 @@ nav {
 }
 
 .skills-list li:hover i {
-    color: var(--primary-bg);
+    color: #FFFFFF; /* White icon on hover */
 }
 
 /* --- Contact Section --- */
@@ -326,9 +353,9 @@ nav {
     width: 100%;
     padding: 18px;
     margin-bottom: 25px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid #e0e0e0; /* Lighter border */
     border-radius: 8px;
-    background-color: #3A3A3C;
+    background-color: #FFFFFF; /* White background */
     color: var(--text-color);
     font-family: 'Poppins', sans-serif;
     font-size: 1rem;
@@ -339,7 +366,7 @@ nav {
 #contact-form textarea:focus {
     outline: none;
     border-color: var(--accent-color);
-    box-shadow: 0 0 12px rgba(255, 149, 0, 0.4);
+    box-shadow: 0 0 12px rgba(26, 115, 232, 0.2); /* Softer shadow */
 }
 
 #contact-form::placeholder {
@@ -366,6 +393,38 @@ nav {
 .social-links a:hover {
     transform: translateY(-8px);
     color: var(--accent-color);
+}
+
+/* --- Back to Top Button --- */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: var(--accent-color);
+    color: #FFFFFF; /* White icon */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    z-index: 100;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: opacity 0.4s, visibility 0.4s, transform 0.4s;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background-color: #1a73e8; /* Keep the accent color on hover */
+    transform: translateY(-5px);
 }
 
 /* --- Footer --- */
