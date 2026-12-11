@@ -1,112 +1,366 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deepak Venkatram - DevOps & AI Automation Engineer</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepak Venkatram · DevOps / Platform Engineer</title>
+  <meta name="description" content="Deepak Venkatram is a DevOps / Platform Engineer in Bangalore with 6 years of experience in AWS, Kubernetes (EKS), Terraform, GitOps and cloud cost optimization." />
+  <meta name="theme-color" content="#08090a" />
+  <meta property="og:title" content="Deepak Venkatram · DevOps / Platform Engineer" />
+  <meta property="og:description" content="AWS · Kubernetes · Terraform · GitOps · FinOps. $180K+ in annual cloud savings." />
+  <meta property="og:image" content="assets/og.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="me" href="https://github.com/deepakvenkatram" />
+  <link rel="me" href="https://www.linkedin.com/in/deepak-venkatram" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308090a'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%23c4f64a'%3Edv%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="grain" aria-hidden="true"></div>
 
-    <header id="header">
-        <nav class="container">
-            <div class="logo">
-                <a href="#home">Deepak Venkatram</a>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <!-- ───────── NAV ───────── -->
+  <header class="nav" id="top">
+    <a href="#top" class="brand" aria-label="Home">
+      <span class="brand-mark">dv</span>
+      <span class="brand-name">Deepak Venkatram</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#impact">Impact</a>
+      <a href="#experience">Experience</a>
+      <a href="#open-source">Open source</a>
+      <a href="#projects">Projects</a>
+      <a href="#stack">Stack</a>
+    </nav>
+    <div class="nav-right">
+      <a href="https://github.com/deepakvenkatram" class="icon-link" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      <a href="https://www.linkedin.com/in/deepak-venkatram" class="icon-link" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M0 1.15C0 .52.52 0 1.17 0h13.66C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.17 1.15H1.17C.52 16 0 15.48 0 14.85V1.15zm4.94 12.24V6.17H2.54v7.22h2.4zM3.74 5.18c.84 0 1.36-.55 1.36-1.25-.02-.71-.52-1.25-1.34-1.25-.82 0-1.36.54-1.36 1.25 0 .7.52 1.25 1.33 1.25h.01zm4.9 8.21V9.36c0-.22.02-.43.08-.58.17-.43.57-.88 1.23-.88.87 0 1.22.66 1.22 1.63v3.86h2.4V9.25c0-2.22-1.18-3.25-2.76-3.25-1.27 0-1.85.7-2.17 1.19v.03h-.02l.02-.03V6.17h-2.4c.03.68 0 7.22 0 7.22h2.4z"/></svg></a>
+      <a href="#contact" class="btn btn-primary btn-sm glow-btn">Let's talk</a>
+    </div>
+  </header>
 
-    <section id="home" class="hero-section">
-        <div class="container hero-content">
-            <div class="hero-text">
-                <h1>Automating Complexity, Engineering the Future.</h1>
-                <p class="subtitle">A DevOps and AI Automation Engineer specializing in building resilient, scalable infrastructure and intelligent workflows.</p>
-                <a href="#contact" class="cta-button">Get In Touch</a>
+  <main>
+    <!-- ───────── HERO ───────── -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="dot-live"></span> Open to platform &amp; SRE roles</p>
+          <h1 class="display reveal">
+            I build platforms<br />that <em>stay up</em> and<br /><em class="lime">cost less.</em>
+          </h1>
+          <p class="lead reveal">
+            DevOps / Platform Engineer with 6 years running production on AWS. I moved
+            self-managed Kubernetes to Amazon EKS, cut the cluster by two-thirds, and wrote
+            compliance rules that check themselves.
+          </p>
+          <div class="hero-cta reveal">
+            <a href="#contact" class="btn btn-primary glow-btn">Get in touch <span aria-hidden="true">→</span></a>
+            <a href="assets/Deepak_Venkatram_Resume.pdf" class="btn btn-ghost" download>Download resume</a>
+          </div>
+          <ul class="checks reveal">
+            <li>AWS · EKS · Terraform</li>
+            <li>GitOps with ArgoCD</li>
+            <li>FinOps &amp; DevSecOps</li>
+          </ul>
+          <div class="hero-socials reveal">
+            <a href="https://github.com/deepakvenkatram" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>github.com/deepakvenkatram</span></a>
+            <a href="https://www.linkedin.com/in/deepak-venkatram" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M0 1.15C0 .52.52 0 1.17 0h13.66C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.17 1.15H1.17C.52 16 0 15.48 0 14.85V1.15zm4.94 12.24V6.17H2.54v7.22h2.4zM3.74 5.18c.84 0 1.36-.55 1.36-1.25-.02-.71-.52-1.25-1.34-1.25-.82 0-1.36.54-1.36 1.25 0 .7.52 1.25 1.33 1.25h.01zm4.9 8.21V9.36c0-.22.02-.43.08-.58.17-.43.57-.88 1.23-.88.87 0 1.22.66 1.22 1.63v3.86h2.4V9.25c0-2.22-1.18-3.25-2.76-3.25-1.27 0-1.85.7-2.17 1.19v.03h-.02l.02-.03V6.17h-2.4c.03.68 0 7.22 0 7.22h2.4z"/></svg><span>in/deepak-venkatram</span></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait">
+            <picture>
+              <source srcset="assets/deepak.webp" type="image/webp" />
+              <img src="assets/deepak.jpg" alt="Portrait of Deepak Venkatram" width="900" height="1028" fetchpriority="high" />
+            </picture>
+            <div class="portrait-fade"></div>
+            <div class="portrait-tag">
+              <span class="mono">Bangalore, IN</span>
+              <span class="mono muted">UTC+5:30</span>
             </div>
-            <div class="hero-image-hexagon-container">
-                <div class="hero-image-hexagon">
-                    <img src="./Deepak.jpg" alt="Professional Headshot">
+          </div>
+
+          <div class="term" aria-label="Terminal showing 10 ready nodes">
+            <div class="term-bar"><i></i><i></i><i></i><span>prod-eks</span></div>
+            <pre class="mono"><span class="muted">$</span> kubectl get nodes | grep -c Ready
+<span class="lime" data-typer>10</span><span class="muted">  # was 30</span></pre>
+          </div>
+        </div>
+      </div>
+
+      <!-- marquee -->
+      <div class="marquee" aria-label="Tools I work with">
+        <div class="marquee-track">
+          <span>AWS</span><span>Amazon EKS</span><span>Kubernetes</span><span>Terraform</span><span>ArgoCD</span><span>Helm</span><span>Docker</span><span>GitHub Actions</span><span>Jenkins</span><span>Prometheus</span><span>Grafana</span><span>ELK</span><span>Trivy</span><span>Gitleaks</span><span>Ansible</span><span>Python</span>
+          <span aria-hidden="true">AWS</span><span aria-hidden="true">Amazon EKS</span><span aria-hidden="true">Kubernetes</span><span aria-hidden="true">Terraform</span><span aria-hidden="true">ArgoCD</span><span aria-hidden="true">Helm</span><span aria-hidden="true">Docker</span><span aria-hidden="true">GitHub Actions</span><span aria-hidden="true">Jenkins</span><span aria-hidden="true">Prometheus</span><span aria-hidden="true">Grafana</span><span aria-hidden="true">ELK</span><span aria-hidden="true">Trivy</span><span aria-hidden="true">Gitleaks</span><span aria-hidden="true">Ansible</span><span aria-hidden="true">Python</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── IMPACT ───────── -->
+    <section class="section" id="impact">
+      <div class="container">
+        <p class="kicker reveal">01 / Impact</p>
+        <h2 class="h2 reveal">Results, <em>in numbers.</em></h2>
+
+        <div class="bento">
+          <article class="card card-xl reveal">
+            <span class="glow-orb" aria-hidden="true"></span>
+            <p class="card-label mono">Cloud FinOps</p>
+            <p class="stat"><span class="lime">$</span><span data-count="180">0</span>K<span class="lime">+</span></p>
+            <p class="card-text">Saved per year on AWS compute. I checked every workload's CPU and memory requests against what it actually used, then rightsized the EKS cluster.</p>
+          </article>
+
+          <article class="card card-tall reveal">
+            <p class="card-label mono">Cluster footprint</p>
+            <p class="stat"><span data-count="66">0</span>%</p>
+            <p class="card-text">Fewer worker nodes: 30 → 10 &times; 8xlarge.</p>
+            <div class="nodes" aria-hidden="true"></div>
+          </article>
+
+          <article class="card reveal">
+            <p class="card-label mono">Data pipelines</p>
+            <p class="stat"><span data-count="8000">0</span>+</p>
+            <p class="card-text">Policy files a month, ingested automatically through client AMS APIs.</p>
+          </article>
+
+          <article class="card reveal">
+            <p class="card-label mono">Compliance-as-Code</p>
+            <p class="stat"><span data-count="100">0</span>+</p>
+            <p class="card-text">Developers covered by custom AWS RDK / Config rules.</p>
+          </article>
+
+          <article class="card card-wide reveal">
+            <p class="card-label mono">Platform modernization</p>
+            <p class="card-title">Self-managed Kubernetes on EC2 <span class="arrow">→</span> <em class="lime">Amazon EKS</em></p>
+            <p class="card-text">I planned and ran the full migration of production workloads. The team no longer maintains a control plane, and services stay highly available.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── EXPERIENCE ───────── -->
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="kicker reveal">02 / Experience</p>
+        <h2 class="h2 reveal">Six years <em>in production.</em></h2>
+
+        <ol class="timeline">
+          <li class="role reveal">
+            <div class="role-meta">
+              <p class="mono muted">Feb 2025 — Present</p>
+              <p class="mono muted">Bangalore</p>
+            </div>
+            <div class="role-body">
+              <h3>DevOps / Platform Engineer <span class="at">@ Exdion Solutions</span></h3>
+              <p class="role-sum">Technical point of contact for a team of software engineers shipping multi-tenant AI SaaS for insurance.</p>
+              <div class="role-tracks">
+                <div>
+                  <h4>EKS modernization</h4>
+                  <ul>
+                    <li>Migrated production from self-managed Kubernetes on EC2 to Amazon EKS.</li>
+                    <li>Ran AI document-extraction engines on EKS and tuned the I/O and throughput of their AWS FSx shared storage.</li>
+                  </ul>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="about" class="section-padding">
-        <div class="container">
-            <div class="section-header">
-                <h2>About Me</h2>
-            </div>
-            <div class="about-content">
-                <p>Hello! I'm a passionate and results-driven DevOps and AI Automation Engineer with a strong track record of designing, implementing, and optimizing robust infrastructure and intelligent workflows. My career is fueled by a deep fascination for leveraging cutting-edge cloud technologies, automation tools, and artificial intelligence to solve complex challenges and drive innovation.</p>
-                <p>I specialize in building end-to-end CI/CD pipelines, orchestrating scalable containerized applications with Kubernetes, and automating operational tasks to enhance efficiency and reliability. My expertise extends to implementing DevSecOps practices, ensuring security is integrated from the ground up, and setting up comprehensive monitoring solutions that provide deep insights into system performance.</p>
-                <p>Beyond traditional DevOps, I actively explore and integrate AI-powered automation frameworks to create smarter, more autonomous systems. Whether it's deploying machine learning models in production environments or automating business processes with intelligent agents, I'm committed to engineering solutions that are not only efficient but also future-proof. Let's connect and collaborate on impactful projects that push the boundaries of technology!</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills" class="section-padding">
-        <div class="container">
-            <div class="section-header">
-                <h2>Skills & Expertise</h2>
-                <p class="sub-headline">My core competencies in DevOps, Cloud, and AI.</p>
-            </div>
-            <ul class="skills-list">
-                <li><i class="fab fa-aws"></i> AWS Cloud</li>
-                <li><i class="fab fa-linux"></i> Linux</li>
-                <li><i class="fas fa-server"></i> Nginx, Apache</li>
-                <li><i class="fab fa-github"></i> Git & GitHub Actions</li>
-                <li><i class="fab fa-jenkins"></i> Jenkins</li>
-                <li><i class="fab fa-ansible"></i> Ansible</li>
-                <li><i class="fas fa-robot"></i> AI Automation (n8n, Make)</li>
-                <li><i class="fab fa-docker"></i> Docker</li>
-                <li><i class="fab fa-kubernetes"></i> Kubernetes</li>
-                <li><i class="fas fa-cubes"></i> Minikube</li>
-                <li><i class="fas fa-lock"></i> Trivy</li>
-                <li><i class="fas fa-fingerprint"></i> Gitleaks</li>
-                <li><i class="fas fa-shield-alt"></i> Pylint</li>
-                <li><i class="fas fa-tachometer-alt"></i> Prometheus</li>
-                <li><i class="fas fa-chart-bar"></i> Grafana</li>
-                <li><i class="fas fa-terminal"></i> Shell Scripting</li>
-                <li><i class="fab fa-python"></i> Python (Boto3, FastAPI)</li>
-            </ul>
-        </div>
-    </section>
-
-    <section id="contact" class="section-padding">
-        <div class="container">
-            <div class="section-header">
-                <h2>Contact Me</h2>
-                <p class="sub-headline">Let's build something amazing together.</p>
-            </div>
-            <div class="contact-content">
-                <form id="contact-form">
-                    <input type="text" id="name" name="name" placeholder="Your Name" required>
-                    <input type="email" id="email" name="email" placeholder="Your Email" required>
-                    <textarea id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
-                    <button type="submit" class="cta-button">Send Message</button>
-                </form>
-                <div class="social-links">
-                    <a href="https://github.com/deepakvenkatram" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://linkedin.com/in/your-profile" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <div>
+                  <h4>FinOps</h4>
+                  <ul>
+                    <li>Cut the cluster from 30 to 10 nodes: <strong>$180K+ saved per year</strong>.</li>
+                    <li>Rightsized EC2 instances and added S3 lifecycle rules that move old files to Infrequent Access and Glacier.</li>
+                  </ul>
                 </div>
+                <div>
+                  <h4>DevSecOps &amp; governance</h4>
+                  <ul>
+                    <li>Wrote Compliance-as-Code rules with AWS RDK and AWS Config, covering 100+ developers.</li>
+                    <li>Quarterly least-privilege audits of AWS IAM and GitHub, drift detection, Trivy and Gitleaks in CI, and ISO 27001 readiness.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>SRE &amp; integrations</h4>
+                  <ul>
+                    <li>API pipelines with client AMS platforms that ingest 8,000+ files a month.</li>
+                    <li>Prometheus and Grafana observability, plus multi-region backups with tested RPO/RTO.</li>
+                  </ul>
+                </div>
+              </div>
             </div>
-        </div>
+          </li>
+
+          <li class="role reveal">
+            <div class="role-meta">
+              <p class="mono muted">Nov 2023 — Feb 2025</p>
+              <p class="mono muted">Bangalore</p>
+            </div>
+            <div class="role-body">
+              <h3>DevOps &amp; Cloud Engineer <span class="at">@ Ganpath Technologies</span></h3>
+              <ul>
+                <li>Provisioned multi-tier AWS (VPC, EC2, S3, IAM) with modular, reusable Terraform.</li>
+                <li>Built CI/CD with Jenkins and GitHub Actions so every service built its containers the same way.</li>
+                <li>Set the release rules: branching standards, automated PR checks, and approvals before staging rollouts.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="role reveal">
+            <div class="role-meta">
+              <p class="mono muted">Dec 2020 — Oct 2023</p>
+              <p class="mono muted">Bangalore</p>
+            </div>
+            <div class="role-body">
+              <h3>SRE / DevOps Engineer <span class="at">@ Datashrubs</span></h3>
+              <ul>
+                <li>Kept multi-tenant Kubernetes up 24/7 for high-volume US mortgage tax applications, with HPA absorbing traffic spikes.</li>
+                <li>Ran the ELK stack for centralized logging and root-cause analysis of production incidents.</li>
+                <li>Automated runbooks in Python (Boto3) and Bash: snapshot checks, log rotation, health checks.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <footer>
-        <p>&copy; 2024 Deepak Venkatram. All rights reserved.</p>
-    </footer>
+    <!-- ───────── OPEN SOURCE ───────── -->
+    <section class="section" id="open-source">
+      <div class="container">
+        <p class="kicker reveal">03 / Open source</p>
+        <h2 class="h2 reveal">Tools I build <em>on my own time.</em></h2>
 
-    <script src="script.js"></script>
+        <div class="oss">
+          <article class="oss-card reveal">
+            <span class="glow-orb" aria-hidden="true"></span>
+            <div class="project-top">
+              <span class="pill">Terraform · AI</span>
+              <a class="gh-link mono" href="https://github.com/deepakvenkatram/DriftGuard" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg> View repo ↗</a>
+            </div>
+            <h3>DriftGuard</h3>
+            <p class="oss-lead">Catches manual changes to AWS infrastructure and explains why they matter.</p>
+            <ol class="flow mono" aria-label="Pipeline">
+              <li>CloudTrail</li><li>EventBridge</li><li>SQS</li><li class="hl">terraform plan -refresh-only</li><li class="hl">Gemini risk analysis</li><li>Slack / Email</li>
+            </ol>
+            <ul class="oss-points">
+              <li>Terraform's own refresh-only plan pins down exactly what drifted.</li>
+              <li>An LLM then rates each drift's security risk and blast radius, using prompts kept in config.</li>
+              <li>The same code runs against LocalStack or real AWS; one config flag switches it.</li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>Terraform</li><li>AWS</li><li>LocalStack</li><li>Docker</li></ul>
+          </article>
+
+          <article class="oss-card reveal">
+            <div class="project-top">
+              <span class="pill">Observability · Security</span>
+              <a class="gh-link mono" href="https://github.com/deepakvenkatram/Ai-Integrated-Log-Sanitizer-And-Analysis" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg> View repo ↗</a>
+            </div>
+            <h3>Log Sanitizer <em class="muted">&amp; AI RCA</em></h3>
+            <p class="oss-lead">Strips secrets out of logs before they're stored, then explains errors when anomalies show up.</p>
+            <ol class="flow mono" aria-label="Pipeline">
+              <li>Services</li><li class="hl">Vector redaction</li><li>Elasticsearch</li><li>Kibana</li><li class="hl">RCA bot · Gemini</li><li>Slack</li>
+            </ol>
+            <ul class="oss-points">
+              <li>Masks PII, API keys and connection strings at the edge, before they reach storage.</li>
+              <li>Detects spikes in log volume and posts an AI root-cause summary to Slack.</li>
+              <li>GitHub Actions unit-tests the redaction rules; a stress agent tests the anomaly detection.</li>
+            </ul>
+            <ul class="tags"><li>Vector</li><li>ELK</li><li>Python</li><li>Docker Compose</li><li>GitHub Actions</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── PROJECTS ───────── -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="kicker reveal">04 / At work</p>
+        <h2 class="h2 reveal">Platforms <em>I keep running.</em></h2>
+
+        <div class="projects">
+          <article class="project reveal">
+            <div class="project-top">
+              <span class="pill">AI · EKS</span>
+              <span class="mono muted">01</span>
+            </div>
+            <h3>Policy Check</h3>
+            <p>AI extraction platform that finds discrepancies in insurance terms. I own its EKS backend and the daily ingestion of 8,000+ documents a month from client AMS platforms.</p>
+            <ul class="tags"><li>EKS</li><li>FSx</li><li>Python</li><li>APIs</li></ul>
+          </article>
+
+          <article class="project reveal">
+            <div class="project-top">
+              <span class="pill">Microservices</span>
+              <span class="mono muted">02</span>
+            </div>
+            <h3>iStudio</h3>
+            <p>Containerized client-facing microservices on EC2. I built reusable, optimized Docker base images that <strong>halved build and deploy times</strong>.</p>
+            <ul class="tags"><li>Docker</li><li>EC2</li><li>CI/CD</li></ul>
+          </article>
+
+          <article class="project reveal">
+            <div class="project-top">
+              <span class="pill">AI chatbot</span>
+              <span class="mono muted">03</span>
+            </div>
+            <h3>EyeQ</h3>
+            <p>Real-time AI insurance chatbot on ECS. I deployed and scaled it so users get policy insights instantly and endorsements turn around faster.</p>
+            <ul class="tags"><li>ECS</li><li>Autoscaling</li><li>Observability</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── STACK ───────── -->
+    <section class="section" id="stack">
+      <div class="container">
+        <p class="kicker reveal">05 / Stack</p>
+        <h2 class="h2 reveal">Tools <em>I reach for.</em></h2>
+
+        <div class="stack">
+          <div class="stack-group reveal"><h4>Cloud</h4><p>AWS: EKS, ECS, EC2, S3, FSx, IAM, VPC, Route 53, CloudWatch, EventBridge, SQS</p></div>
+          <div class="stack-group reveal"><h4>Containers</h4><p>Kubernetes, Helm, Docker, Ingress, Cluster Autoscaler, HPA</p></div>
+          <div class="stack-group reveal"><h4>IaC</h4><p>Terraform (modular), Ansible, AWS Config, AWS RDK, drift detection</p></div>
+          <div class="stack-group reveal"><h4>CI/CD &amp; GitOps</h4><p>ArgoCD, GitHub Actions, Jenkins, release governance, GitHub RBAC</p></div>
+          <div class="stack-group reveal"><h4>Security</h4><p>DevSecOps, least-privilege IAM, Trivy, Gitleaks, ISO 27001 readiness</p></div>
+          <div class="stack-group reveal"><h4>Observability</h4><p>Prometheus, Grafana, ELK, Vector, SLO/SLI alerting, disaster recovery</p></div>
+          <div class="stack-group reveal"><h4>Code</h4><p>Python (Boto3), Bash, REST APIs, LLM integration (Gemini)</p></div>
+          <div class="stack-group reveal"><h4>Education</h4><p>B.E. Information Science, Atria Institute of Technology (VTU)</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── CONTACT ───────── -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="glow-orb big" aria-hidden="true"></span>
+          <p class="kicker">06 / Contact</p>
+          <h2 class="display-sm">Need a platform that's <em class="lime">cheaper to run</em> and <em>easier to trust</em>?</h2>
+          <p class="lead">I'm happy to talk about platform, DevOps and SRE roles, or about a messy cluster.</p>
+          <div class="hero-cta">
+            <a href="mailto:deepak.venkatram@outlook.com" class="btn btn-primary glow-btn">deepak.venkatram@outlook.com</a>
+            <button type="button" class="btn btn-ghost" data-copy="deepak.venkatram@outlook.com">Copy email</button>
+          </div>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/deepak-venkatram" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://github.com/deepakvenkatram" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="assets/Deepak_Venkatram_Resume.pdf" download>Resume (PDF) ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <p class="mono muted">© <span id="year"></span> Deepak Venkatram</p>
+      <p class="mono muted footer-links"><a href="https://github.com/deepakvenkatram" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/deepak-venkatram" target="_blank" rel="noopener">LinkedIn</a></p>
+      <a href="#top" class="mono">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>

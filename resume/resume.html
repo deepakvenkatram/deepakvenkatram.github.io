@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Deepak Venkatram · DevOps / Platform Engineer · Resume</title>
+<!--
+  Source of truth for the resume. Edit here, then regenerate the PDFs:
+    ./resume/build.sh
+  Opening with ?public hides the phone number (that version is the one served on the website).
+-->
+<style>
+  @page { size: A4; margin: 11mm 13mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Calibri", "Carlito", "Fira Sans", "Segoe UI", Arial, sans-serif; font-size: 9.6pt; line-height: 1.36; color: #1d1d1f; }
+  a { color: inherit; text-decoration: none; }
+  header { text-align: center; margin-bottom: 7pt; }
+  h1 { font-size: 21pt; letter-spacing: .04em; margin: 0; color: #1f3a8a; }
+  .title { font-size: 11.5pt; font-weight: 600; color: #444; margin: 1pt 0 3pt; }
+  .contact { color: #444; font-size: 9.2pt; }
+  .contact span + span::before { content: "  •  "; color: #999; }
+  h2 { font-size: 10.5pt; color: #1f3a8a; letter-spacing: .05em; text-transform: uppercase; margin: 8pt 0 4pt; padding-bottom: 2pt; border-bottom: 1.2pt solid #1f3a8a; }
+  p { margin: 0; }
+  .summary { text-align: justify; }
+  .skills { display: grid; grid-template-columns: 128pt 1fr; gap: 1.5pt 8pt; }
+  .skills b { color: #1f3a8a; }
+  .job { margin-top: 5pt; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-head .co { font-weight: 700; color: #1f3a8a; font-size: 10.2pt; }
+  .job-head .role { font-weight: 600; color: #444; }
+  .job-head .when { font-style: italic; color: #555; font-size: 9pt; white-space: nowrap; }
+  ul { margin: 2pt 0 0; padding-left: 13pt; }
+  li { margin: 0 0 1.6pt; text-align: justify; }
+  li b { font-weight: 700; }
+  .sub { font-weight: 700; font-style: italic; color: #1f3a8a; font-size: 9.4pt; margin: 4pt 0 0; }
+  .proj-link { color: #1f3a8a; font-weight: 400; font-size: 8.8pt; }
+  code { font-size: 8.4pt; }
+  .public .phone { display: none; }
+</style>
+</head>
+<body>
+<script>if (location.search.includes("public")) document.body.classList.add("public");</script>
+
+<header>
+  <h1>DEEPAK VENKATRAM</h1>
+  <p class="title">DevOps / Platform Engineer</p>
+  <p class="contact">
+    <span>Bangalore, India</span><span class="phone">+91-7892106197</span><span><a href="mailto:deepak.venkatram@outlook.com">deepak.venkatram@outlook.com</a></span><span><a href="https://www.linkedin.com/in/deepak-venkatram">linkedin.com/in/deepak-venkatram</a></span><span><a href="https://github.com/deepakvenkatram">github.com/deepakvenkatram</a></span>
+  </p>
+</header>
+
+<h2>Professional Summary</h2>
+<p class="summary">
+  DevOps / Platform Engineer with 6 years running production SaaS on AWS. Migrated self-managed Kubernetes to Amazon EKS
+  and rightsized the cluster from 30 to 10 nodes, saving <b>$180K+ a year</b>. I build guardrails as code (Terraform, ArgoCD,
+  AWS Config / RDK) and AI-assisted operations tools for infrastructure drift detection and incident root-cause analysis.
+  I'm the technical point of contact for my engineering team and work directly with client technology teams.
+</p>
+
+<h2>Technical Skills</h2>
+<div class="skills">
+  <b>Cloud</b><span>AWS: EKS, ECS, EC2, S3, FSx, IAM, VPC, Route 53, CloudWatch, CloudTrail, EventBridge, SQS, Systems Manager</span>
+  <b>Containers</b><span>Kubernetes (EKS, self-managed), Helm, Docker, Docker Compose, Ingress, Cluster Autoscaler, HPA</span>
+  <b>Infrastructure as Code</b><span>Terraform (modular), Ansible, AWS Config, AWS RDK, LocalStack, drift detection</span>
+  <b>CI/CD &amp; GitOps</b><span>ArgoCD, GitHub Actions, Jenkins, release governance, branching strategy, GitHub RBAC</span>
+  <b>Security</b><span>DevSecOps, least-privilege IAM audits, Trivy, Gitleaks, log redaction, ISO 27001 audit readiness</span>
+  <b>Observability &amp; SRE</b><span>Prometheus, Grafana, ELK (Elasticsearch, Logstash, Kibana), Vector, SLO/SLI alerting, disaster recovery</span>
+  <b>Languages &amp; AI</b><span>Python (Boto3), Bash, REST APIs, LLM integration (Gemini), prompt design, Slack / webhook automation</span>
+</div>
+
+<h2>Professional Experience</h2>
+
+<div class="job">
+  <div class="job-head">
+    <p><span class="co">Exdion Solutions</span> <span class="role">| DevOps / Platform Engineer</span></p>
+    <p class="when">Feb 2025 – Present | Bangalore</p>
+  </div>
+  <p class="sub">Platform &amp; cost</p>
+  <ul>
+    <li><b>EKS migration:</b> Migrated production workloads from self-managed Kubernetes on EC2 to Amazon EKS, removing control-plane maintenance and keeping services highly available.</li>
+    <li><b>Cluster rightsizing:</b> Cut EKS worker nodes by 66% (30 → 10 8xlarge nodes) by matching CPU and memory requests and limits to measured usage, saving <b>$180K+ a year</b> in compute.</li>
+    <li><b>Cost hygiene:</b> Rightsized and decommissioned under-used EC2 dev and staging instances, and added S3 lifecycle rules that move aged data to Infrequent Access and Glacier.</li>
+    <li><b>AI workloads:</b> Run AI document-extraction engines on EKS, and tune AWS FSx shared-storage throughput and I/O for high-volume extraction.</li>
+  </ul>
+  <p class="sub">Security &amp; governance</p>
+  <ul>
+    <li><b>Compliance-as-Code:</b> Wrote custom AWS Config rules with AWS RDK that continuously enforce policy for <b>100+ developers</b> across internal teams and vendors.</li>
+    <li><b>Access &amp; drift:</b> Run quarterly least-privilege audits of AWS IAM and the GitHub organization, and built drift-detection scripts that keep Dev, Staging and Prod in parity.</li>
+    <li><b>Pipeline security:</b> Added Trivy image scanning and Gitleaks secret detection to CI/CD, and wrote the infrastructure documentation for ISO 27001 audit readiness.</li>
+  </ul>
+  <p class="sub">Integrations, reliability &amp; team</p>
+  <ul>
+    <li><b>Client API pipelines:</b> Built automated integrations with client Agency Management Systems that ingest <b>8,000+ policy files a month</b>. Agreed API specs, authentication and delivery workflows directly with client technology teams.</li>
+    <li><b>Observability &amp; DR:</b> Built Prometheus and Grafana dashboards for EKS node health, pod metrics and AMS API latency. Set up automated database snapshots and multi-region backups with validated RPO/RTO.</li>
+    <li><b>Team lead:</b> Technical point of contact for the software engineering team: sprint operations, code reviews, deployment verification and infrastructure support.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <p><span class="co">Ganpath Technologies</span> <span class="role">| DevOps &amp; Cloud Engineer</span></p>
+    <p class="when">Nov 2023 – Feb 2025 | Bangalore</p>
+  </div>
+  <ul>
+    <li><b>Infrastructure as Code:</b> Provisioned multi-tier AWS infrastructure (VPC, EC2, S3, security groups, IAM) for SaaS product modules using modular, reusable Terraform.</li>
+    <li><b>CI/CD:</b> Built Jenkins and GitHub Actions pipelines that standardized container builds and shortened release cycles.</li>
+    <li><b>Release governance:</b> Introduced branching standards, automated pull-request checks and approval gates for staging rollouts.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <p><span class="co">Datashrubs</span> <span class="role">| SRE / DevOps Engineer</span></p>
+    <p class="when">Dec 2020 – Oct 2023 | Bangalore</p>
+  </div>
+  <ul>
+    <li><b>Cluster reliability:</b> Kept multi-tenant Kubernetes clusters running 24/7 for high-volume US mortgage tax-certificate applications, with Horizontal Pod Autoscalers absorbing traffic spikes.</li>
+    <li><b>Centralized logging:</b> Ran the ELK stack for log parsing, and led root-cause analysis of production incidents.</li>
+    <li><b>Ops automation:</b> Wrote Python (Boto3) and Bash runbooks that automate snapshot verification, log rotation and server health checks.</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+<p class="sub" style="margin-top:2pt">Open source</p>
+<ul>
+  <li><b>DriftGuard: AI-assisted Terraform drift detection</b> <a class="proj-link" href="https://github.com/deepakvenkatram/DriftGuard">github.com/deepakvenkatram/DriftGuard</a><br />
+    Event-driven pipeline (CloudTrail → EventBridge → SQS). Each manual change triggers <code>terraform plan -refresh-only</code>, which pins down the exact drift. Gemini then assesses its security risk and blast radius, and an alert goes to Slack or email. The same code runs on LocalStack or AWS. <i>Python, Terraform, AWS, Docker.</i></li>
+  <li><b>Log Sanitizer &amp; AI Root-Cause Pipeline</b> <a class="proj-link" href="https://github.com/deepakvenkatram/Ai-Integrated-Log-Sanitizer-And-Analysis">github.com/deepakvenkatram/Ai-Integrated-Log-Sanitizer-And-Analysis</a><br />
+    Vector redacts PII, API keys and credentials before logs reach Elasticsearch and Kibana. A bot detects log-volume anomalies and posts Gemini-generated root-cause analysis to Slack. GitHub Actions CI unit-tests the redaction rules. <i>Vector, ELK, Python, Docker Compose.</i></li>
+</ul>
+<p class="sub">At work</p>
+<ul>
+  <li><b>Exdion iStudio:</b> Containerized client-facing microservices on EC2. Built reusable Docker base images that <b>cut build and deploy time by 50%</b>.</li>
+  <li><b>Exdion EyeQ:</b> Deployed and scaled a real-time AI insurance chatbot on Amazon ECS that gives instant policy insights.</li>
+</ul>
+
+<h2>Education</h2>
+<p><b style="color:#1f3a8a">Bachelor of Engineering, Information Science</b> | Atria Institute of Technology, Visvesvaraya Technological University</p>
+
+</body>
+</html>
