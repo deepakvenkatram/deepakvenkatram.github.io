@@ -1,0 +1,8 @@
+.git
+.github
+*.md
+Dockerfile
+docker-compose.yml
+Deepak_Venkatram.png
+Deepak_Venkatram_DevOps_Resume_Final.pdf
+resume/
